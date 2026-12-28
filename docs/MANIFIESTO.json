@@ -1,0 +1,296 @@
+[
+  {
+    "archivo": "codigo/99_auxiliares/stata/Convert_df.do",
+    "origen": "tesis_documento/Data/IDECA/GDR_df/Convert_df.do",
+    "sha256": "569b847fafefda1bcd5ef4e83f1bc24cdfea9bea881395d94dbca5479fd5037d",
+    "lineas_originales": 22
+  },
+  {
+    "archivo": "codigo/99_auxiliares/stata/deciles.do",
+    "origen": "tesis_documento/Data/Med Pob DANE/deciles.do",
+    "sha256": "f0abfabd145017da3bbdce95fae0f7660b98be8dcc56982da2376d9220ff4604",
+    "lineas_originales": 18
+  },
+  {
+    "archivo": "codigo/99_auxiliares/stata/Pob.do",
+    "origen": "tesis_documento/Data/Población/Pob.do",
+    "sha256": "bb9d663caf98b6cf38535edf6bc957a2ef7d3131a527673d3b0abe793f443d7b",
+    "lineas_originales": 10
+  },
+  {
+    "archivo": "codigo/99_auxiliares/stata/keep.do",
+    "origen": "tesis_documento/Data/SDIS/Update 2024/keep.do",
+    "sha256": "91f441545021cfb398ad9eb90b79a3aba1e33d0b9dec2557b682529f61b2bf45",
+    "lineas_originales": 10
+  },
+  {
+    "archivo": "codigo/01_preparacion/stata/00 Procesamiento Población PrCenso SDP.do",
+    "origen": "tesis_documento/Procesamiento/00 Procesamiento Población PrCenso SDP.do",
+    "sha256": "53ed1296acca2b4480d8d37f0d98bf0c13c4d625c61abb54e88f35c852bcb9e8",
+    "lineas_originales": 36
+  },
+  {
+    "archivo": "codigo/01_preparacion/stata/00 Procesamiento Población PrCenso SDP_corr.do",
+    "origen": "tesis_documento/Procesamiento/00 Procesamiento Población PrCenso SDP_corr.do",
+    "sha256": "53ed1296acca2b4480d8d37f0d98bf0c13c4d625c61abb54e88f35c852bcb9e8",
+    "lineas_originales": 36
+  },
+  {
+    "archivo": "codigo/02_georreferenciacion/stata/0098 Procesamiento georeferenciación IDEA.do",
+    "origen": "tesis_documento/Procesamiento/0098 Procesamiento georeferenciación IDEA.do",
+    "sha256": "ee4dd1337e4f2903592adcecabfeceadf875bd35308598163ab2e94b40adf8cf",
+    "lineas_originales": 40
+  },
+  {
+    "archivo": "codigo/01_preparacion/stata/00a Pesos delitos.do",
+    "origen": "tesis_documento/Procesamiento/00a Pesos delitos.do",
+    "sha256": "d3fdce1bd89ac9c8f5d475ef3e8e033134a8f187f7273b0460bac7207f1a00ca",
+    "lineas_originales": 41
+  },
+  {
+    "archivo": "codigo/01_preparacion/stata/01 Compilación bases Siedco _corr.do",
+    "origen": "tesis_documento/Procesamiento/01 Compilación bases Siedco _corr.do",
+    "sha256": "44127993f6556d2c6479817af4579a6216ff2d86307b3abc5b76efd595886067",
+    "lineas_originales": 477
+  },
+  {
+    "archivo": "codigo/01_preparacion/stata/01 Compilación bases Siedco _corrUNDweight.do",
+    "origen": "tesis_documento/Procesamiento/01 Compilación bases Siedco _corrUNDweight.do",
+    "sha256": "8302e4a2eb1f0e2ced6ce6f6f064fd53875bf770603a8c4cf6f2a08c3e6f2c82",
+    "lineas_originales": 486
+  },
+  {
+    "archivo": "codigo/01_preparacion/stata/01 Compilación bases Siedco.do",
+    "origen": "tesis_documento/Procesamiento/01 Compilación bases Siedco.do",
+    "sha256": "0ae82dd09f7f0f448ffa7a1e76b77aee13db3bf16d3ebe43960f39555d4636d4",
+    "lineas_originales": 469
+  },
+  {
+    "archivo": "codigo/01_preparacion/stata/02 Compilación SDP.do",
+    "origen": "tesis_documento/Procesamiento/02 Compilación SDP.do",
+    "sha256": "413ac1a308d4bcdc62cc2a3d9ea53f8d05431c0918b50913ee57943fa9ae60bb",
+    "lineas_originales": 145
+  },
+  {
+    "archivo": "codigo/01_preparacion/stata/02a Compilación SDP.do",
+    "origen": "tesis_documento/Procesamiento/02a Compilación SDP.do",
+    "sha256": "7b91632cdd3a764a8895c6847e1ad71e45a31a9afbed2a3903b15b8790f9354a",
+    "lineas_originales": 79
+  },
+  {
+    "archivo": "codigo/02_georreferenciacion/stata/02a SDP & SDIS Direcciones.do",
+    "origen": "tesis_documento/Procesamiento/02a SDP & SDIS Direcciones.do",
+    "sha256": "7711d3d4cd650a536a6d2335fb4bde99a7748c27eddacea3a41049dfd767f34b",
+    "lineas_originales": 110
+  },
+  {
+    "archivo": "codigo/01_preparacion/stata/02b Compilacion SDP.do",
+    "origen": "tesis_documento/Procesamiento/02b Compilacion SDP.do",
+    "sha256": "da368d32bb4fa616c2ecaede029c1cfbfc6a5818ebea719508c764fef5f1f0cd",
+    "lineas_originales": 29
+  },
+  {
+    "archivo": "codigo/02_georreferenciacion/stata/02b DPS & SDIS Dir.do",
+    "origen": "tesis_documento/Procesamiento/02b DPS & SDIS Dir.do",
+    "sha256": "3668642e25565d8ca6ac58463621c615f46dc86c6c96a3283b1b21e700af974e",
+    "lineas_originales": 123
+  },
+  {
+    "archivo": "codigo/01_preparacion/stata/03 Compilación SDIS.do",
+    "origen": "tesis_documento/Procesamiento/03 Compilación SDIS.do",
+    "sha256": "4747c6e4f5d1ef4bf59ee5febdfac996d2d48653e426ef731dc8c3c3642ca7bc",
+    "lineas_originales": 449
+  },
+  {
+    "archivo": "codigo/01_preparacion/stata/04 Compilación bases DPS.do",
+    "origen": "tesis_documento/Procesamiento/04 Compilación bases DPS.do",
+    "sha256": "fd32f001d73a8d587dafd77f5d405a431eadee59badea6457fc2e2adce33b0ca",
+    "lineas_originales": 1659
+  },
+  {
+    "archivo": "codigo/04_estimacion/stata/05 merge_all and regs - Robustez.do",
+    "origen": "tesis_documento/Procesamiento/05 merge_all and regs - Robustez.do",
+    "sha256": "d822676813cb3b1fae6fb1bf8270f0eb9e285a284038f5b302ba6e715e967732",
+    "lineas_originales": 673
+  },
+  {
+    "archivo": "codigo/04_estimacion/stata/05 merge_all and regs _corr - Pond.do",
+    "origen": "tesis_documento/Procesamiento/05 merge_all and regs _corr - Pond.do",
+    "sha256": "f3b932dd8ed41da7efb22d0a7757a976e7afcff6d47b594b99724ac117a7b3c0",
+    "lineas_originales": 1365
+  },
+  {
+    "archivo": "codigo/04_estimacion/stata/05 merge_all and regs _corr.do",
+    "origen": "tesis_documento/Procesamiento/05 merge_all and regs _corr.do",
+    "sha256": "2670ebc57779615c5476e233bb0243c18a04db3ceee9cc2405dbb22ea046d740",
+    "lineas_originales": 1936
+  },
+  {
+    "archivo": "codigo/04_estimacion/stata/05 merge_all and regs.do",
+    "origen": "tesis_documento/Procesamiento/05 merge_all and regs.do",
+    "sha256": "33a49302fcef906f0f1358f9a2d62d4ca2ea406057486132b8a2eb920a1442a2",
+    "lineas_originales": 1255
+  },
+  {
+    "archivo": "codigo/04_estimacion/stata/05 merge_all and regs_p2026 - did_multiplegt.do",
+    "origen": "tesis_documento/Procesamiento/05 merge_all and regs_p2026 - did_multiplegt.do",
+    "sha256": "b8308021a45c512e7d52d49e7315de39f3e8aabd7ef35a06fcc53c01564712a7",
+    "lineas_originales": 230
+  },
+  {
+    "archivo": "codigo/04_estimacion/stata/05 merge_all and regs_p2026.do",
+    "origen": "tesis_documento/Procesamiento/05 merge_all and regs_p2026.do",
+    "sha256": "189e72631eedfb73e637ec99b1a95b32bbb98c8868ac354d374b57994a8f6ef0",
+    "lineas_originales": 625
+  },
+  {
+    "archivo": "codigo/04_estimacion/stata/06 merge_all and regs IV_all.do",
+    "origen": "tesis_documento/Procesamiento/06 merge_all and regs IV_all.do",
+    "sha256": "ca5c4b72a0d4d034fc511fbbfb18e7ee6a3abfd2954ef673515498436f9a84a2",
+    "lineas_originales": 835
+  },
+  {
+    "archivo": "codigo/04_estimacion/stata/06 merge_all and regs MMG IV_all.do",
+    "origen": "tesis_documento/Procesamiento/06 merge_all and regs MMG IV_all.do",
+    "sha256": "43667aa352a785dbddf6143ddf16a312f917f288d86021e216bc9a46481a65c1",
+    "lineas_originales": 869
+  },
+  {
+    "archivo": "codigo/04_estimacion/stata/06 merge_all and regs MMG.do",
+    "origen": "tesis_documento/Procesamiento/06 merge_all and regs MMG.do",
+    "sha256": "06aaa8db16d92fb9f8c2d5152c29a08e7949d158a8521a72ca16caab1c2e26b9",
+    "lineas_originales": 761
+  },
+  {
+    "archivo": "codigo/05_figuras_descriptivas/stata/10 descriptivas Programas.do",
+    "origen": "tesis_documento/Procesamiento/10 descriptivas Programas.do",
+    "sha256": "40c0ea43da525e3e3a34071288ba8a8bc8e54aec7bc2b449c6d404869d6190a1",
+    "lineas_originales": 87
+  },
+  {
+    "archivo": "codigo/05_figuras_descriptivas/stata/11 descriptivas DPS.do",
+    "origen": "tesis_documento/Procesamiento/11 descriptivas DPS.do",
+    "sha256": "2abc951f545bae313422fd9d520788cfbbaa6ba74c97d678090024e3991c7d94",
+    "lineas_originales": 234
+  },
+  {
+    "archivo": "codigo/05_figuras_descriptivas/stata/11 descriptivas hog unicos IMG IS Yciclo.do",
+    "origen": "tesis_documento/Procesamiento/11 descriptivas hog unicos IMG IS Yciclo.do",
+    "sha256": "280ed216e721f3e7cbbb8664a0d54e615bf641cb571b1cf1a1d720c1b6a4a09e",
+    "lineas_originales": 37
+  },
+  {
+    "archivo": "codigo/01_preparacion/stata/99 Compilación bases DPS.do",
+    "origen": "tesis_documento/Procesamiento/99 Compilación bases DPS.do",
+    "sha256": "b1f919da991d2f6c16b59c1a3de76e9f6989977fd31ee178651f7758fde0b18e",
+    "lineas_originales": 994
+  },
+  {
+    "archivo": "codigo/01_preparacion/stata/99 Compilación bases SHD.do",
+    "origen": "tesis_documento/Procesamiento/99 Compilación bases SHD.do",
+    "sha256": "0c95abea6fd774eb7998a537a3c9f6a1f1374d3e647f6955d7687d81940128bc",
+    "lineas_originales": 82
+  },
+  {
+    "archivo": "codigo/03_controles/r/99 Controles Espaciales.R",
+    "origen": "tesis_documento/Procesamiento/99 Controles Espaciales.R",
+    "sha256": "d831c906e46b5503b50125b98b052da254abccf2bb3037b0184557f4d467c2a2",
+    "lineas_originales": 50
+  },
+  {
+    "archivo": "codigo/04_estimacion/stata/99 Otras especificaciones.do",
+    "origen": "tesis_documento/Procesamiento/99 Otras especificaciones.do",
+    "sha256": "777ce4677b837456739ac06e5d02b740de1211e6ebf910eb7628dfa53104c7ae",
+    "lineas_originales": 580
+  },
+  {
+    "archivo": "codigo/03_controles/stata/99_controles.do",
+    "origen": "tesis_documento/Procesamiento/99_controles.do",
+    "sha256": "e2541a0f8909a3292fdfa1308a38f988565e668a616e2a6f0d126988d45b090a",
+    "lineas_originales": 107
+  },
+  {
+    "archivo": "codigo/05_figuras_descriptivas/stata/99_mapas tx.do",
+    "origen": "tesis_documento/Procesamiento/99_mapas tx.do",
+    "sha256": "cb187443b694898789722b01bed0a5e263fbfead4f12e5ff654b56dcd3bacb03",
+    "lineas_originales": 90
+  },
+  {
+    "archivo": "codigo/02_georreferenciacion/python/001 Direcciones 2_0.ipynb",
+    "origen": "tesis_python/Procesamiento/001 Direcciones 2_0.ipynb",
+    "sha256": "44794fbd3ea9c72f9d2b3e957952f2ad072f413b898866c0a9e108567a39ccc7",
+    "lineas_originales": 1259
+  },
+  {
+    "archivo": "codigo/02_georreferenciacion/python/001 Direcciones 3_0.ipynb",
+    "origen": "tesis_python/Procesamiento/001 Direcciones 3_0.ipynb",
+    "sha256": "f393948c9cddd446e4e9707f3580db38a6fc3928d2605aacdec885740239813e",
+    "lineas_originales": 415
+  },
+  {
+    "archivo": "codigo/02_georreferenciacion/python/002 join geof to unidades geog.ipynb",
+    "origen": "tesis_python/Procesamiento/002 join geof to unidades geog.ipynb",
+    "sha256": "b1ba5162bf794e93b6e92d01979552d2451b70ff69a0d5f54682c82cb648ae81",
+    "lineas_originales": 205
+  },
+  {
+    "archivo": "codigo/99_auxiliares/python/002 información espacial.ipynb",
+    "origen": "tesis_python/Procesamiento/99/002 información espacial.ipynb",
+    "sha256": "3a6215fdc58566ead8e868cc287642198c4311701cd75643d2861f7ee261cc72",
+    "lineas_originales": 95
+  },
+  {
+    "archivo": "codigo/03_controles/python/Calculo Hogares y Personas por UPZ.ipynb",
+    "origen": "tesis_python/Procesamiento/99/Calculo Hogares y Personas por UPZ.ipynb",
+    "sha256": "d651057c355e6258a2c4dd1e70fd68ce5429d9d807b24b069aa5c8263cd5f212",
+    "lineas_originales": 154
+  },
+  {
+    "archivo": "codigo/03_controles/python/IPM-Indice de disimilitud.ipynb",
+    "origen": "tesis_python/Procesamiento/99/IPM-Indice de disimilitud.ipynb",
+    "sha256": "59819cc956f5359eefa05cf9b0ef8ec73366110df49b9e52a6838277a8f3beb8",
+    "lineas_originales": 61
+  },
+  {
+    "archivo": "codigo/03_controles/python/IPM.ipynb",
+    "origen": "tesis_python/Procesamiento/99/IPM.ipynb",
+    "sha256": "857bc928c22b5687b5f301bea7645d85a080ffa0bd7f4408d025f0d040fcbcd8",
+    "lineas_originales": 42
+  },
+  {
+    "archivo": "codigo/05_figuras_descriptivas/python/Geo_maps.ipynb",
+    "origen": "tesis_python/Procesamiento/Geo_maps.ipynb",
+    "sha256": "c5afb5ce09b3aaa3b6c2043a4f313bb9546a7e9066093f5c05a2cab11511e8a8",
+    "lineas_originales": 75
+  },
+  {
+    "archivo": "codigo/05_figuras_descriptivas/python/Linea de tiempo Programas-Eng.ipynb",
+    "origen": "tesis_python/Procesamiento/Linea de tiempo Programas-Eng.ipynb",
+    "sha256": "2727e0f427e1da546aeddc8b5486ebcab32529fb9874b69969210e231726e02e",
+    "lineas_originales": 758
+  },
+  {
+    "archivo": "codigo/05_figuras_descriptivas/python/Linea de tiempo Programas.ipynb",
+    "origen": "tesis_python/Procesamiento/Linea de tiempo Programas.ipynb",
+    "sha256": "5b60579344b5fc50ffe5eb7c4c49440382a277bf6d68066eefcf6c9854de9045",
+    "lineas_originales": 547
+  },
+  {
+    "archivo": "codigo/05_figuras_descriptivas/python/tendencia pre tratamiento.ipynb",
+    "origen": "tesis_python/Procesamiento/tendencia pre tratamiento.ipynb",
+    "sha256": "5d08758b39b914ab97897cf718040c55e19a4041eb8bb2372a75f162aed626db",
+    "lineas_originales": 593
+  },
+  {
+    "archivo": "codigo/03_controles/python/TM - Localidades.ipynb",
+    "origen": "tesis_python/Procesamiento/TM - Localidades.ipynb",
+    "sha256": "267fba9c672dfcc11547d532f2f2c6314858e2bc0e2a4bb09e06de2a35decd5d",
+    "lineas_originales": 628
+  },
+  {
+    "archivo": "codigo/99_auxiliares/python/Untitled3.ipynb",
+    "origen": "tesis_python/Untitled3.ipynb",
+    "sha256": "f7be5ca098daa0d14f56cec740bb065e088e38501bda5046a1ce3da511b819d0",
+    "lineas_originales": 51
+  }
+]
